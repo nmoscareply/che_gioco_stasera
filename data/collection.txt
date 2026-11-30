@@ -1,4 +1,4 @@
-COLLEZIONE BGG di nkbobo, aggiornata 2026-11-29T11:54+00:00. 443 giochi (espansioni escluse).
+COLLEZIONE BGG di nkbobo, aggiornata 2026-11-30T13:35+00:00. 443 giochi (espansioni escluse).
 Colonne: nome | giocatori | durata in minuti | peso 1-5 | voto medio utenti BGG | partite giocate | ottimale a (giocatori) | meccaniche
 Il simbolo ? indica un dato non disponibile.
 Ark Nova | 1-4 | 150 | 3.8 | 8.5 | 0 | 2 | Auction: Dutch, Contracts, End Game Bonuses, Events, Expiring Actions, Grid Coverage, Hand Management, Hexagon Grid
@@ -70,7 +70,7 @@ Profiler: The Ghosts Of Brandonsbury | 1-6 | 120 | 1.5 | 7.7 | 0 | 2 | Cooperati
 Indagini Minute | 1-10 | 90 | 2.5 | 7.7 | 0 | 1,2,3,4,5,6,7,8,9,10 | Deduction
 Russian Railroads | 2-4 | 120 | 3.4 | 7.7 | 0 | 4 | End Game Bonuses, Tech Trees / Tech Tracks, Turn Order: Claim Action, Worker Placement
 Rajas of the Ganges | 2-4 | 75 | 2.9 | 7.7 | 0 | 4 | Connections, Dice Rolling, Race, Tile Placement, Track Movement, Worker Placement, Worker Placement with Dice Workers
-Elementica | 1-4 | 100 | 3.4 | 7.7 | 0 | 2,3 | ?
+Elementica | 1-4 | 100 | 3.2 | 7.7 | 0 | 2,3 | ?
 Puerto Rico 1897 | 2-5 | 120 | 3.0 | 7.7 | 0 | 4 | Action Drafting, End Game Bonuses, Follow, Hidden Victory Points, Increase Value of Unchosen Resources, Turn Order: Progressive, Variable Phase Order
 Imperial Steam | 2-4 | 120 | 4.2 | 7.7 | 0 | 4 | Action Points, Contracts, Delayed Purchase, End Game Bonuses, Income, Market, Network and Route Building, Open Drafting
 Azul | 2-4 | 45 | 1.8 | 7.7 | 0 | 2 | End Game Bonuses, Grid Coverage, Open Drafting, Pattern Building, Set Collection, Square Grid, Tile Placement, Turn Order: Claim Action
@@ -84,10 +84,10 @@ The Red Cathedral | 1-4 | 80 | 2.8 | 7.7 | 0 | 3 | Area Majority / Influence, Co
 Now or Never | 1-4 | 180 | 3.6 | 7.6 | 0 | 2 | Action Drafting, Hand Management, Narrative Choice / Paragraph, Solo / Solitaire Game, Tile Placement, Variable Player Powers
 Sagrada Artisans | 2-4 | 60 | 2.5 | 7.6 | 0 | 2 | Dice Rolling, End Game Bonuses, Grid Coverage, Legacy Game, Open Drafting, Paper-and-Pencil, Pattern Building, Scenario / Mission / Campaign Game
 DJ Set | 3-16 | 20 | 1.0 | 7.6 | 0 | 4,6,8,9,10 | Team-Based Game
-Sanctuary | 1-5 | 100 | 2.8 | 7.6 | 0 | 2,3 | Action Queue, Hand Management, Hexagon Grid, Open Drafting, Set Collection, Solo / Solitaire Game, Tile Placement, Variable Set-up
+Sanctuary | 1-5 | 100 | 2.9 | 7.6 | 0 | 2,3 | Action Queue, Hand Management, Hexagon Grid, Open Drafting, Set Collection, Solo / Solitaire Game, Tile Placement, Variable Set-up
 Galileo Galilei | 1-4 | 100 | 3.0 | 7.6 | 0 | 3 | Area Majority / Influence, End Game Bonuses, Rondel, Variable Set-up
-Fly Away | 2-5 | 20 | 1.7 | 7.6 | 0 | 2,3,4 | ?
--60° | 1-4 | 180 | 3.8 | 7.6 | 0 | 2,3 | Deck, Bag, and Pool Building, End Game Bonuses, Hand Management, Push Your Luck, Solo / Solitaire Game, Worker Placement
+Fly Away | 2-5 | 20 | 1.7 | 7.6 | 0 | 2,3,4 | End Game Bonuses
+-60° | 1-4 | 180 | 3.8 | 7.6 | 0 | 2 | Deck, Bag, and Pool Building, End Game Bonuses, Hand Management, Push Your Luck, Solo / Solitaire Game, Worker Placement
 Fashion | 2-5 | 15 | ? | 7.6 | 0 | ? | Auction / Bidding, Hand Management
 Perspectives Blue | 2-6 | 90 | 1.6 | 7.6 | 0 | 3,4 | Communication Limits, Cooperative Game, Deduction
 Everdell Duo | 1-2 | 30 | 2.7 | 7.6 | 0 | 2 | Contracts, Cooperative Game, Income, Open Drafting, Scenario / Mission / Campaign Game, Set Collection, Solo / Solitaire Game, Variable Set-up
@@ -182,15 +182,15 @@ Tikal | 2-4 | 90 | 2.8 | 7.3 | 0 | 4 | Action Points, Area Majority / Influence,
 YRO | 1-5 | 30 | 2.0 | 7.3 | 0 | 3,4 | Hand Management, Push Your Luck, Set Collection
 La Mia Prima Adventura: Il Tesoro di Atlantide | 1-2 | 20 | 1.0 | 7.3 | 0 | 1,2 | Cooperative Game, Storytelling
 Prospect Detective: Caso 0090 – La carpa di via Catamone | 1-99 | 150 | ? | 7.3 | 0 | ? | Cooperative Game, Deduction
-Medico | 2-4 | 90 | 2.8 | 7.3 | 0 | 4 | Pick-up and Deliver, Simultaneous Action Selection
-Borealis: Arctic Expeditions | 2-4 | 45 | 2.4 | 7.3 | 0 | 3 | End Game Bonuses, Hand Management, Open Drafting, Pattern Recognition, Race, Set Collection, Slide / Push, Track Movement
+Medico | 2-4 | 90 | 2.7 | 7.3 | 0 | 4 | Pick-up and Deliver, Simultaneous Action Selection
+Borealis: Arctic Expeditions | 2-4 | 45 | 2.3 | 7.3 | 0 | 3 | End Game Bonuses, Hand Management, Open Drafting, Pattern Recognition, Race, Set Collection, Slide / Push, Track Movement
 Tribes of the Wind | 2-5 | 90 | 2.7 | 7.3 | 0 | 3 | Closed Drafting, Contracts, End Game Bonuses, Grid Coverage, Hand Management, Movement Points, Neighbor Scope, Race
 Kingdomino | 2-4 | 25 | 1.2 | 7.3 | 0 | 2,4 | Enclosure, Matching, Open Drafting, Tile Placement, Turn Order: Claim Action
 Suspects: Claire Harper, Eternal Investigator | 1-6 | 90 | 2.3 | 7.3 | 0 | 2 | Cooperative Game, Deduction, Solo / Solitaire Game, Storytelling
 Time's Up! | 4-18 | 90 | 1.2 | 7.3 | 0 | 6,8 | Acting, Communication Limits, Memory, Team-Based Game
 Knitting Circle | 1-4 | 45 | 2.1 | 7.3 | 0 | 2 | Chaining, Contracts, End Game Bonuses, Market, Matching, Open Drafting, Pattern Building, Rondel
 Luna | 1-4 | 100 | 3.3 | 7.3 | 0 | 4 | Area Majority / Influence, Modular Board, Point to Point Movement, Solo / Solitaire Game, Tile Placement, Worker Placement
-Lost Cities | 2 | 30 | 1.5 | 7.3 | 0 | 2 | Hand Management, Melding and Splaying, Ordering, Push Your Luck, Score-and-Reset Game, Set Collection
+Lost Cities | 2 | 30 | 1.5 | 7.3 | 0 | 2 | Hand Management, Lane Battler, Melding and Splaying, Ordering, Push Your Luck, Score-and-Reset Game, Set Collection
 Roam | 2-4 | 45 | 1.8 | 7.3 | 0 | 3 | Action Retrieval, Area Majority / Influence, Auction Compensation, Grid Coverage, Square Grid
 Courtisans | 2-5 | 30 | 1.3 | 7.3 | 0 | 4 | End Game Bonuses, Set Collection, Take That
 The Pillars of the Earth | 2-4 | 120 | 2.8 | 7.3 | 0 | 4 | Events, Market, Turn Order: Claim Action, Turn Order: Random, Worker Placement, Worker Placement, Different Worker Types
@@ -383,7 +383,7 @@ Lupus in Tabula | 8-24 | 40 | 1.2 | 6.5 | 0 | 10,11,12,13,14,15 | Player Elimina
 Ninja Master | 2-5 | 15 | 1.0 | 6.5 | 0 | 3,4 | Dice Rolling, Pattern Recognition, Speed Matching
 Tasso Banana | 2-6 | 15 | 1.0 | 6.5 | 0 | 3,4 | Stacking and Balancing
 Friese's Landlord | 2-6 | 40 | 1.8 | 6.5 | 0 | 4 | Hand Management, Income, Interrupts, Layering, Multi-Use Cards, Open Drafting, Set Collection, Take That
-Legions: Abyss Universe | 2 | 30 | 2.1 | 6.5 | 0 | 2 | Area Majority / Influence
+Legions: Abyss Universe | 2 | 30 | 2.1 | 6.5 | 0 | 2 | Area Majority / Influence, Lane Battler
 Mamie Moule Maki | 2-8 | 30 | 1.0 | 6.4 | 0 | 4,5,6,7,8 | Voting
 Quoridor Pac-Man | 2-5 | 15 | 1.4 | 6.4 | 0 | 2,4 | Connections, Grid Movement, Square Grid
 Buffet Boss | 1-5 | 25 | 1.1 | 6.4 | 0 | 3,4 | Open Drafting, Stacking and Balancing, Variable Player Powers
@@ -412,7 +412,7 @@ De Influencer | 2-5 | 30 | 1.0 | 6.2 | 0 | 2,3 | Area Majority / Influence, Card
 Mini Crimes: The End of the Games | 1-8 | 30 | 1.0 | 6.2 | 0 | 1,2 | Cooperative Game, Deduction, Scenario / Mission / Campaign Game, Storytelling
 Mini Crimes: Like Cat and Mouse | 1-8 | 30 | 1.0 | 6.2 | 0 | 1,2 | Cooperative Game, Deduction, Scenario / Mission / Campaign Game, Storytelling
 Sequence | 2-12 | 30 | 1.3 | 6.2 | 0 | 3,4 | Hand Management, Pattern Building, Take That, Team-Based Game
-The Mix | 1-4 | 90 | 2.5 | 6.2 | 0 | ? | Deck, Bag, and Pool Building, Dice Rolling, Income, Market, Resource to Move, Simultaneous Action Selection, Worker Placement
+The Mix | 1-4 | 90 | 2.4 | 6.2 | 0 | ? | Deck, Bag, and Pool Building, Dice Rolling, Income, Market, Resource to Move, Simultaneous Action Selection, Worker Placement
 Espresso Doppio | 1-2 | 30 | 1.3 | 6.2 | 0 | 2 | Contracts
 Warehouse 51 | 3-5 | 45 | 1.8 | 6.2 | 0 | 5 | Auction / Bidding, Set Collection
 Dreamember | 2-6 | 30 | 2.0 | 6.2 | 0 | 3,4 | Betting and Bluffing, Deduction, Hand Management
@@ -420,7 +420,7 @@ Depot | 3-5 | 15 | 1.5 | 6.1 | 0 | 4 | Ladder Climbing
 Wool Street | 2-5 | 15 | ? | 6.1 | 0 | ? | Auction / Bidding, Commodity Speculation
 Operation: Mata Hari | 3-8 | 45 | 2.0 | 6.1 | 0 | 7 | Auction / Bidding, Betting and Bluffing, Hand Management, Trading
 Fire & Stone | 2-4 | 60 | 2.0 | 6.1 | 0 | 4 | Worker Placement
-Rolliverse Star Wars | 2-4 | 20 | 1.5 | 6.1 | 0 | 2 | Dice Rolling, Push Your Luck, Re-rolling and Locking, Set Collection
+Rolliverse Star Wars | 2-4 | 20 | 1.3 | 6.1 | 0 | 2 | Dice Rolling, Push Your Luck, Re-rolling and Locking, Set Collection
 Exploding Kittens | 2-5 | 15 | 1.1 | 6.1 | 0 | 4,5 | Hand Management, Hot Potato, Player Elimination, Push Your Luck, Set Collection, Take That
 50 Clues: The Home Temple | 1-5 | 20 | 2.0 | 6.1 | 0 | 2 | Cooperative Game, Storytelling
 Ding! | 2-7 | 10 | 1.0 | 6.0 | 0 | 4,5,6,7 | ?
