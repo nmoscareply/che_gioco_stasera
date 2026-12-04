@@ -1,4 +1,4 @@
-COLLEZIONE BGG di nkbobo, aggiornata 2026-12-03T02:11+00:00. 442 giochi (espansioni escluse).
+COLLEZIONE BGG di nkbobo, aggiornata 2026-12-04T04:14+00:00. 442 giochi (espansioni escluse).
 Colonne: nome | giocatori | durata in minuti | peso 1-5 | voto medio utenti BGG | partite giocate | ottimale a (giocatori) | meccaniche
 Il simbolo ? indica un dato non disponibile.
 Ark Nova | 1-4 | 150 | 3.8 | 8.5 | 0 | 2 | Auction: Dutch, Contracts, End Game Bonuses, Events, Expiring Actions, Grid Coverage, Hand Management, Hexagon Grid
@@ -86,7 +86,7 @@ Sagrada Artisans | 2-4 | 60 | 2.5 | 7.6 | 0 | 2 | Dice Rolling, End Game Bonuses
 Now or Never | 1-4 | 180 | 3.6 | 7.6 | 0 | 2 | Action Drafting, Hand Management, Narrative Choice / Paragraph, Solo / Solitaire Game, Tile Placement, Variable Player Powers
 DJ Set | 3-16 | 20 | 1.0 | 7.6 | 0 | 4,6,8,9,10 | Team-Based Game
 Sanctuary | 1-5 | 100 | 2.9 | 7.6 | 0 | 2,3 | Action Queue, Hand Management, Hexagon Grid, Open Drafting, Set Collection, Solo / Solitaire Game, Tile Placement, Variable Set-up
--60° | 1-4 | 180 | 3.8 | 7.6 | 0 | 2 | Deck, Bag, and Pool Building, End Game Bonuses, Hand Management, Push Your Luck, Solo / Solitaire Game, Worker Placement
+-60° | 1-4 | 180 | 3.8 | 7.6 | 0 | 2,3 | Deck, Bag, and Pool Building, End Game Bonuses, Hand Management, Push Your Luck, Solo / Solitaire Game, Worker Placement
 Galileo Galilei | 1-4 | 100 | 3.0 | 7.6 | 0 | 3 | Area Majority / Influence, End Game Bonuses, Rondel, Variable Set-up
 Fashion | 2-5 | 15 | ? | 7.6 | 0 | ? | Auction / Bidding, Hand Management
 Perspectives Blue | 2-6 | 90 | 1.6 | 7.6 | 0 | 3,4 | Communication Limits, Cooperative Game, Deduction
