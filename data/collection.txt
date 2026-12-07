@@ -1,4 +1,4 @@
-COLLEZIONE BGG di nkbobo, aggiornata 2026-12-06T11:52+00:00. 443 giochi (espansioni escluse).
+COLLEZIONE BGG di nkbobo, aggiornata 2026-12-07T13:19+00:00. 443 giochi (espansioni escluse).
 Colonne: nome | giocatori | durata in minuti | peso 1-5 | voto medio utenti BGG | partite giocate | ottimale a (giocatori) | meccaniche
 Il simbolo ? indica un dato non disponibile.
 Ark Nova | 1-4 | 150 | 3.8 | 8.5 | 0 | 2 | Auction: Dutch, Contracts, End Game Bonuses, Events, Expiring Actions, Grid Coverage, Hand Management, Hexagon Grid
@@ -136,7 +136,7 @@ Village | 2-4 | 90 | 3.1 | 7.5 | 0 | 4 | Area Majority / Influence, Contracts, S
 Messina 1347 | 1-4 | 140 | 3.6 | 7.5 | 0 | 3 | Grid Movement, Income, Modular Board, Solo / Solitaire Game, Track Movement, Variable Player Powers, Variable Set-up, Worker Placement
 Botanik | 2 | 30 | 1.8 | 7.5 | 0 | 2 | End Game Bonuses, Modular Board, Network and Route Building, Open Drafting, Pattern Building, Set Collection, Square Grid, Take That
 Koi | 1-4 | 45 | 2.1 | 7.5 | 0 | 3 | Contracts, End Game Bonuses, Open Drafting, Pattern Building, Solo / Solitaire Game, Tile Placement
-Kronologic: Paris 1920 | 1-4 | 30 | 2.1 | 7.5 | 0 | ? | Deduction, Grid Movement, Paper-and-Pencil, Point to Point Movement, Race
+Kronologic: Paris 1920 | 1-4 | 30 | 2.0 | 7.5 | 0 | ? | Deduction, Grid Movement, Paper-and-Pencil, Point to Point Movement, Race
 The Magnificent | 1-4 | 90 | 3.1 | 7.5 | 0 | ? | Contracts, Dice Rolling, End Game Bonuses, Grid Coverage, Movement Points, Open Drafting, Set Collection, Solo / Solitaire Game
 Trolls and Princesses | 2-4 | 120 | 3.3 | 7.5 | 0 | 3,4 | Action Points, Hand Management, Set Collection, Tile Placement, Worker Placement
 Garden | 2-5 | 15 | ? | 7.5 | 0 | ? | Set Collection
