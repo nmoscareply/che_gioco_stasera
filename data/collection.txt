@@ -1,4 +1,4 @@
-COLLEZIONE BGG di nkbobo, aggiornata 2026-12-11T19:30+00:00. 449 giochi (espansioni escluse).
+COLLEZIONE BGG di nkbobo, aggiornata 2026-12-12T18:07+00:00. 449 giochi (espansioni escluse).
 Colonne: nome | giocatori | durata in minuti | peso 1-5 | voto medio utenti BGG | partite giocate | ottimale a (giocatori) | meccaniche
 Il simbolo ? indica un dato non disponibile.
 Ark Nova | 1-4 | 150 | 3.8 | 8.5 | 0 | 2 | Auction: Dutch, Contracts, End Game Bonuses, Events, Expiring Actions, Grid Coverage, Hand Management, Hexagon Grid
@@ -64,7 +64,7 @@ Five Tribes: The Djinns of Naqala | 2-4 | 80 | 2.8 | 7.8 | 0 | 2 | Auction / Bid
 Rebirth | 2-4 | 60 | 2.0 | 7.8 | 0 | 3 | Area Majority / Influence, Contracts, End Game Bonuses, Hexagon Grid, Tile Placement
 The Voyages of Marco Polo | 2-4 | 100 | 3.2 | 7.8 | 0 | 4 | Contracts, Dice Rolling, End Game Bonuses, Point to Point Movement, Resource to Move, Turn Order: Claim Action, Variable Player Powers, Variable Set-up
 Wayfarers of the South Tigris | 1-4 | 90 | 3.8 | 7.8 | 0 | 2 | Area Majority / Influence, End Game Bonuses, Modular Board, Open Drafting, Race, Set Collection, Solo / Solitaire Game, Tags
-Come Sail Away! | 1-4 | 25 | 2.0 | 7.7 | 0 | 2,3 | Closed Drafting, Mancala, Modular Board, Simultaneous Action Selection
+Come Sail Away! | 1-4 | 25 | 2.1 | 7.7 | 0 | 2,3 | Closed Drafting, Mancala, Modular Board, Simultaneous Action Selection
 Trajan | 2-4 | 120 | 3.6 | 7.7 | 0 | 4 | Area Movement, Hand Management, Mancala, Open Drafting, Set Collection
 Kutná Hora: The City of Silver | 2-4 | 120 | 3.3 | 7.7 | 0 | 3,4 | Action Queue, Events, Hand Management, Market, Multi-Use Cards, Square Grid, Tile Placement, Turn Order: Progressive
 Hidden Games Tatort: Ein Drahtseilakt | 1-6 | 180 | 2.0 | 7.7 | 0 | 2 | Cooperative Game, Deduction, Scenario / Mission / Campaign Game
@@ -94,7 +94,7 @@ Perspectives Blue | 2-6 | 90 | 1.6 | 7.6 | 0 | 3,4 | Communication Limits, Coope
 Everdell Duo | 1-2 | 30 | 2.7 | 7.6 | 0 | 2 | Contracts, Cooperative Game, Income, Open Drafting, Scenario / Mission / Campaign Game, Set Collection, Solo / Solitaire Game, Variable Set-up
 Lacrimosa | 1-4 | 90 | 3.2 | 7.6 | 0 | 3 | Area Majority / Influence, Deck, Bag, and Pool Building, End Game Bonuses, Movement Points, Multi-Use Cards, Open Drafting
 The Isle of Cats | 1-4 | 90 | 2.4 | 7.6 | 0 | 3 | Closed Drafting, Grid Coverage, Hidden Victory Points, Income, Open Drafting, Pattern Building, Set Collection, Solo / Solitaire Game
-World Wonders | 1-5 | 70 | 2.3 | 7.6 | 0 | 3 | Action Points, Grid Coverage, Loans, Open Drafting, Solo / Solitaire Game, Square Grid, Tile Placement
+World Wonders | 1-5 | 70 | 2.2 | 7.6 | 0 | 3 | Action Points, Grid Coverage, Loans, Open Drafting, Solo / Solitaire Game, Square Grid, Tile Placement
 Boonlake | 1-4 | 160 | 3.8 | 7.6 | 0 | 3 | End Game Bonuses, Follow, Hexagon Grid, Income, Map Addition, Multi-Use Cards, Point to Point Movement, Solo / Solitaire Game
 Coimbra | 2-4 | 90 | 3.2 | 7.6 | 0 | 3 | Action Drafting, Auction / Bidding, Dice Rolling, End Game Bonuses, Income, Open Drafting, Point to Point Movement, Set Collection
 So Clover! | 3-6 | 30 | 1.1 | 7.6 | 0 | 3,4 | Communication Limits, Cooperative Game
@@ -106,7 +106,7 @@ Dorfromantik: The Board Game | 1-6 | 60 | 1.6 | 7.6 | 0 | 1,2 | Area Majority / 
 In the Year of the Dragon: 10th Anniversary | 2-5 | 100 | 2.9 | 7.6 | 0 | 4,5 | Action Drafting, Events, Hand Management, Turn Order: Stat-Based
 EXIT: The Game – Advent Calendar: The Intergalactic Race | 1-99 | 45 | 1.9 | 7.6 | 0 | 2 | Cooperative Game, Deduction, Solo / Solitaire Game, Storytelling
 Bora Bora | 2-4 | 120 | 3.7 | 7.6 | 0 | 4 | Dice Rolling, Set Collection, Worker Placement, Worker Placement with Dice Workers
-Behind | 1-99 | 90 | 1.7 | 7.6 | 0 | 2 | Cooperative Game, Deduction
+Behind | 1-99 | 90 | 1.8 | 7.6 | 0 | 2 | Cooperative Game, Deduction
 Unlock!: Extraordinary Adventures | 1-6 | 90 | 2.2 | 7.6 | 0 | 2 | Cooperative Game, Deduction, Scenario / Mission / Campaign Game, Storytelling
 Woodcraft | 1-4 | 120 | 3.8 | 7.6 | 0 | 3 | Action Drafting, Contracts, Dice Rolling, End Game Bonuses, Income, Rondel, Solo / Solitaire Game
 Let's Go! To Japan | 1-4 | 60 | 2.3 | 7.6 | 0 | 3 | Closed Drafting, Contracts, End Game Bonuses, Hand Management, Melding and Splaying, Multi-Use Cards, Set Collection, Simultaneous Action Selection
@@ -136,7 +136,7 @@ Fashion | 2-5 | 15 | ? | 7.5 | 0 | ? | Auction / Bidding, Hand Management
 Village | 2-4 | 90 | 3.1 | 7.5 | 0 | 4 | Area Majority / Influence, Contracts, Set Collection, Turn Order: Claim Action, Worker Placement, Worker Placement, Different Worker Types
 Messina 1347 | 1-4 | 140 | 3.6 | 7.5 | 0 | 3 | Grid Movement, Income, Modular Board, Solo / Solitaire Game, Track Movement, Variable Player Powers, Variable Set-up, Worker Placement
 Botanik | 2 | 30 | 1.8 | 7.5 | 0 | 2 | End Game Bonuses, Modular Board, Network and Route Building, Open Drafting, Pattern Building, Set Collection, Square Grid, Take That
-Koi | 1-4 | 45 | 2.1 | 7.5 | 0 | 3 | Contracts, End Game Bonuses, Open Drafting, Pattern Building, Solo / Solitaire Game, Tile Placement
+Koi | 1-4 | 45 | 2.0 | 7.5 | 0 | 3 | Contracts, End Game Bonuses, Open Drafting, Pattern Building, Solo / Solitaire Game, Tile Placement
 Kronologic: Paris 1920 | 1-4 | 30 | 2.0 | 7.5 | 0 | ? | Deduction, Grid Movement, Paper-and-Pencil, Point to Point Movement, Race
 The Magnificent | 1-4 | 90 | 3.1 | 7.5 | 0 | ? | Contracts, Dice Rolling, End Game Bonuses, Grid Coverage, Movement Points, Open Drafting, Set Collection, Solo / Solitaire Game
 Garden | 2-5 | 15 | ? | 7.5 | 0 | ? | Set Collection
@@ -250,7 +250,7 @@ Coal Baron: The Great Card Game | 2-4 | 80 | 2.7 | 7.1 | 0 | ? | Contracts, Hand
 Settlement | 1-4 | 90 | 2.2 | 7.1 | 0 | ? | End Game Bonuses, Set Collection, Solo / Solitaire Game, Tile Placement, Turn Order: Pass Order
 EXIT: The Game – Theft on the Mississippi | 1-4 | 90 | 2.8 | 7.0 | 0 | 2 | Cooperative Game, Deduction
 Ascension: Deckbuilding Game | 1-4 | 30 | 2.1 | 7.0 | 0 | 2 | Deck, Bag, and Pool Building, Hand Management, Open Drafting
-RoboRally | 2-8 | 120 | 2.4 | 7.0 | 0 | 5,6 | Action Queue, Bias, Grid Movement, Lose a Turn, Modular Board, Programmed Movement, Race, Scenario / Mission / Campaign Game
+RoboRally | 2-8 | 120 | 2.4 | 7.0 | 0 | 5,6 | Action Queue, Bias, Facing, Grid Movement, Lose a Turn, Modular Board, Programmed Movement, Race
 Ziggurat | 2-4 | 45 | 1.6 | 7.0 | 0 | 4 | Cooperative Game, Legacy Game, Modular Board, Scenario / Mission / Campaign Game, Three Dimensional Movement
 Alhambra | 2-6 | 60 | 2.1 | 7.0 | 0 | 3 | Area Majority / Influence, Hand Management, Open Drafting, Set Collection, Tile Placement
 Onirim (Second Edition) | 1-2 | 15 | 1.6 | 7.0 | 0 | 1 | Cooperative Game, Hand Management, Move Through Deck, Open Drafting, Set Collection, Solo / Solitaire Game
@@ -329,7 +329,7 @@ Pirate King! | 2-5 | 15 | 1.2 | 6.8 | 0 | 2,3,4 | Deck Construction, Push Your L
 Cockroach Poker | 2-6 | 20 | 1.1 | 6.8 | 0 | 5 | Hand Management, Set Collection, Single Loser Game
 Similo: Board Games '22 | 2-8 | 15 | 1.1 | 6.8 | 0 | 3,4 | Communication Limits, Cooperative Game, Deduction, Score-and-Reset Game, Voting
 Ice Split | 2-4 | 15 | 1.0 | 6.8 | 0 | 4 | ?
-Colt Super Express | 3-7 | 20 | 1.1 | 6.8 | 0 | 4,5,6 | Action Queue, Hand Management, Memory, Player Elimination, Programmed Movement, Simultaneous Action Selection
+Colt Super Express | 3-7 | 20 | 1.1 | 6.8 | 0 | 4,5,6 | Action Queue, Facing, Hand Management, Memory, Player Elimination, Programmed Movement, Simultaneous Action Selection
 Timeline: Classic | 2-6 | 15 | 1.1 | 6.8 | 0 | 3,4 | ?
 Zena 1814 | 2-5 | 90 | 2.9 | 6.8 | 0 | 5 | Area Majority / Influence, Hand Management
 Sierra West | 1-4 | 60 | 3.0 | 6.8 | 0 | 2 | Action Queue, Deck, Bag, and Pool Building, Dice Rolling, End Game Bonuses, Hand Management, Modular Board, Open Drafting, Resource to Move
@@ -448,5 +448,5 @@ Unlock!: Short Adventures – The Ocean's Heart | 1-6 | 45 | 2.0 | 5.3 | 0 | 2 |
 Ramses Pyramid | 2-4 | 20 | 1.2 | 5.0 | 0 | 4 | Dice Rolling, Memory, Modular Board
 Judge Your Friends | 2-8 | 20 | ? | 4.9 | 0 | ? | Deduction, Drawing, Voting
 Never Have I Ever: The Game of Poor Life Decisions | 4-12 | 30 | 1.0 | 4.8 | 0 | 4,5,8 | Hand Management
-Monopoly | 2-8 | 180 | 1.6 | 4.4 | 0 | 4 | Auction / Bidding, Auction: English, Income, Loans, Lose a Turn, Ownership, Player Elimination, Roll / Spin and Move
+Monopoly | 2-8 | 180 | 1.6 | 4.4 | 0 | 4 | Auction / Bidding, Auction: English, Events, Income, Loans, Lose a Turn, Ownership, Player Elimination
 The League of the Extraordinary Collectors | 2-99 | 120 | ? | 3.0 | 0 | ? | Communication Limits, Cooperative Game, Finale Ending, Highest-Lowest Scoring, Paper-and-Pencil, Pattern Recognition, Questions and Answers, Roles with Asymmetric Information
