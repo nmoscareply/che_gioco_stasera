@@ -1,4 +1,4 @@
-COLLEZIONE BGG di nkbobo, aggiornata 2026-12-19T09:10+00:00. 454 giochi (espansioni escluse).
+COLLEZIONE BGG di nkbobo, aggiornata 2026-12-20T09:20+00:00. 454 giochi (espansioni escluse).
 Colonne: nome | giocatori | durata in minuti | peso 1-5 | voto medio utenti BGG | partite giocate | ottimale a (giocatori) | meccaniche
 Il simbolo ? indica un dato non disponibile.
 Ark Nova | 1-4 | 150 | 3.8 | 8.5 | 0 | 2 | Auction: Dutch, Contracts, End Game Bonuses, Events, Expiring Actions, Grid Coverage, Hand Management, Hexagon Grid
@@ -18,7 +18,7 @@ The Castles of Burgundy | 2-4 | 90 | 3.0 | 8.2 | 0 | 2 | Delayed Purchase, Dice 
 Sherlock Holmes Consulting Detective: The Baker Street Irregulars | 1-8 | 90 | 2.3 | 8.2 | 0 | 2 | Cooperative Game, Deduction, Narrative Choice / Paragraph, Storytelling
 Cozy Stickerville | 1-6 | 30 | 1.2 | 8.1 | 0 | 2 | Cooperative Game, Legacy Game, Narrative Choice / Paragraph, Scenario / Mission / Campaign Game, Solo / Solitaire Game
 The Trial of the Forest | 2-4 | 120 | 2.7 | 8.1 | 0 | 3 | Set Collection, Storytelling, Track Movement
-Fly Away | 2-5 | 20 | 1.7 | 8.1 | 0 | 2,3,4 | End Game Bonuses
+Fly Away | 2-5 | 20 | 2.0 | 8.1 | 0 | 2,3,4,5 | End Game Bonuses
 Barrage | 1-4 | 180 | 4.1 | 8.1 | 0 | 4 | Contracts, End Game Bonuses, Income, Network and Route Building, Ownership, Solo / Solitaire Game, Turn Order: Stat-Based, Variable Player Powers
 DecKreative | 1-54 | 1000 | ? | 8.1 | 0 | ? | Dice Rolling, Move Through Deck, Narrative Choice / Paragraph, Rock-Paper-Scissors, Role Playing, Storytelling
 Luthier | 1-4 | 150 | 3.8 | 8.1 | 0 | 3 | Area Majority / Influence, Auction / Bidding, Dice Rolling, End Game Bonuses, Open Drafting, Solo / Solitaire Game, Turn Order: Claim Action, Variable Phase Order
@@ -117,7 +117,7 @@ Let's Go! To Japan | 1-4 | 60 | 2.3 | 7.6 | 0 | 3 | Closed Drafting, Contracts, 
 Azul: Summer Pavilion | 2-4 | 45 | 2.1 | 7.6 | 0 | 2,3 | End Game Bonuses, Open Drafting, Pattern Building, Set Collection, Tile Placement, Turn Order: Claim Action
 Cooper Island | 1-4 | 120 | 4.2 | 7.5 | 0 | 3 | Income, Layering, Tile Placement, Turn Order: Claim Action, Worker Placement, Worker Placement, Different Worker Types
 That's Pretty Clever! | 1-4 | 30 | 1.9 | 7.5 | 0 | 2 | Dice Rolling, Highest-Lowest Scoring, Paper-and-Pencil, Re-rolling and Locking, Solo / Solitaire Game
-EXIT: The Game – Advent Calendar: The Intergalactic Race | 1-99 | 45 | 1.9 | 7.5 | 0 | 2 | Cooperative Game, Deduction, Solo / Solitaire Game, Storytelling
+EXIT: The Game – Advent Calendar: The Intergalactic Race | 1-99 | 45 | 2.1 | 7.5 | 0 | 2 | Cooperative Game, Deduction, Solo / Solitaire Game, Storytelling
 The Gang | 3-6 | 20 | 1.6 | 7.5 | 0 | 5 | Communication Limits, Cooperative Game, Deduction, Predictive Bid
 Tea Garden | 2-4 | 120 | 3.1 | 7.5 | 0 | 3 | Automatic Resource Growth, Deck, Bag, and Pool Building, End Game Bonuses
 Faraway | 2-6 | 25 | 2.0 | 7.5 | 0 | 2,3 | Constrained Bidding, End Game Bonuses, Hand Management, Open Drafting, Selection Order Bid, Set Collection, Simultaneous Action Selection, Tags
@@ -437,7 +437,7 @@ Exploding Kittens | 2-5 | 15 | 1.1 | 6.1 | 0 | 4,5 | Hand Management, Hot Potato
 Ding! | 2-7 | 10 | 1.0 | 6.1 | 0 | 4,5,6,7 | ?
 Spray | 2-5 | 15 | ? | 6.0 | 0 | ? | Deduction, Tile Placement
 New York, New York | 2-4 | 30 | 1.2 | 5.9 | 0 | 3,4 | Tile Placement
-Munchkin | 3-6 | 120 | 1.8 | 5.9 | 0 | 4 | Hand Management, Race, Take That, Variable Player Powers
+Munchkin | 3-6 | 120 | 1.8 | 5.9 | 0 | 4 | Dice Rolling, Hand Management, Race, Take That, Variable Player Powers
 CONEX | 2-4 | 20 | 1.0 | 5.8 | 0 | 2,3,4 | Dice Rolling, Layering, Pattern Building, Tile Placement
 Skyward Republic | 2-4 | 75 | 2.5 | 5.8 | 0 | 4 | Contracts, End Game Bonuses, Hand Management, I Cut, You Choose, Open Drafting
 Trains and Stations | 3-5 | 45 | 1.8 | 5.8 | 0 | 4 | Dice Rolling, Network and Route Building
@@ -453,5 +453,5 @@ Unlock!: Short Adventures – The Ocean's Heart | 1-6 | 45 | 2.0 | 5.3 | 0 | 2 |
 Ramses Pyramid | 2-4 | 20 | 1.2 | 5.0 | 0 | 4 | Dice Rolling, Memory, Modular Board
 Judge Your Friends | 2-8 | 20 | ? | 4.9 | 0 | ? | Deduction, Drawing, Voting
 Never Have I Ever: The Game of Poor Life Decisions | 4-12 | 30 | 1.0 | 4.8 | 0 | 4,5,8 | Hand Management
-Monopoly | 2-8 | 180 | 1.6 | 4.4 | 0 | 4 | Auction / Bidding, Auction: English, Events, Income, Loans, Lose a Turn, Ownership, Player Elimination
+Monopoly | 2-8 | 180 | 1.6 | 4.4 | 0 | 4 | Auction / Bidding, Auction: English, Dice Rolling, Events, Income, Loans, Lose a Turn, Ownership
 The League of the Extraordinary Collectors | 2-99 | 120 | ? | 3.0 | 0 | ? | Communication Limits, Cooperative Game, Finale Ending, Highest-Lowest Scoring, Paper-and-Pencil, Pattern Recognition, Questions and Answers, Roles with Asymmetric Information
