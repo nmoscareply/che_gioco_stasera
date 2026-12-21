@@ -1,4 +1,4 @@
-COLLEZIONE BGG di nkbobo, aggiornata 2026-12-20T09:20+00:00. 454 giochi (espansioni escluse).
+COLLEZIONE BGG di nkbobo, aggiornata 2026-12-21T10:30+00:00. 454 giochi (espansioni escluse).
 Colonne: nome | giocatori | durata in minuti | peso 1-5 | voto medio utenti BGG | partite giocate | ottimale a (giocatori) | meccaniche
 Il simbolo ? indica un dato non disponibile.
 Ark Nova | 1-4 | 150 | 3.8 | 8.5 | 0 | 2 | Auction: Dutch, Contracts, End Game Bonuses, Events, Expiring Actions, Grid Coverage, Hand Management, Hexagon Grid
@@ -18,7 +18,7 @@ The Castles of Burgundy | 2-4 | 90 | 3.0 | 8.2 | 0 | 2 | Delayed Purchase, Dice 
 Sherlock Holmes Consulting Detective: The Baker Street Irregulars | 1-8 | 90 | 2.3 | 8.2 | 0 | 2 | Cooperative Game, Deduction, Narrative Choice / Paragraph, Storytelling
 Cozy Stickerville | 1-6 | 30 | 1.2 | 8.1 | 0 | 2 | Cooperative Game, Legacy Game, Narrative Choice / Paragraph, Scenario / Mission / Campaign Game, Solo / Solitaire Game
 The Trial of the Forest | 2-4 | 120 | 2.7 | 8.1 | 0 | 3 | Set Collection, Storytelling, Track Movement
-Fly Away | 2-5 | 20 | 2.0 | 8.1 | 0 | 2,3,4,5 | End Game Bonuses
+Fly Away | 2-5 | 20 | 1.8 | 8.1 | 0 | 2,3,4,5 | End Game Bonuses, Once-Per-Game Abilities, Open Drafting, Pattern Building, Set Collection, Tile Placement
 Barrage | 1-4 | 180 | 4.1 | 8.1 | 0 | 4 | Contracts, End Game Bonuses, Income, Network and Route Building, Ownership, Solo / Solitaire Game, Turn Order: Stat-Based, Variable Player Powers
 DecKreative | 1-54 | 1000 | ? | 8.1 | 0 | ? | Dice Rolling, Move Through Deck, Narrative Choice / Paragraph, Rock-Paper-Scissors, Role Playing, Storytelling
 Luthier | 1-4 | 150 | 3.8 | 8.1 | 0 | 3 | Area Majority / Influence, Auction / Bidding, Dice Rolling, End Game Bonuses, Open Drafting, Solo / Solitaire Game, Turn Order: Claim Action, Variable Phase Order
@@ -120,7 +120,7 @@ That's Pretty Clever! | 1-4 | 30 | 1.9 | 7.5 | 0 | 2 | Dice Rolling, Highest-Low
 EXIT: The Game – Advent Calendar: The Intergalactic Race | 1-99 | 45 | 2.1 | 7.5 | 0 | 2 | Cooperative Game, Deduction, Solo / Solitaire Game, Storytelling
 The Gang | 3-6 | 20 | 1.6 | 7.5 | 0 | 5 | Communication Limits, Cooperative Game, Deduction, Predictive Bid
 Tea Garden | 2-4 | 120 | 3.1 | 7.5 | 0 | 3 | Automatic Resource Growth, Deck, Bag, and Pool Building, End Game Bonuses
-Faraway | 2-6 | 25 | 2.0 | 7.5 | 0 | 2,3 | Constrained Bidding, End Game Bonuses, Hand Management, Open Drafting, Selection Order Bid, Set Collection, Simultaneous Action Selection, Tags
+Faraway | 2-6 | 25 | 1.9 | 7.5 | 0 | 2,3 | Constrained Bidding, End Game Bonuses, Hand Management, Open Drafting, Selection Order Bid, Set Collection, Simultaneous Action Selection, Tags
 Mindbug: First Contact | 2 | 25 | 1.9 | 7.5 | 0 | 2 | Hand Management, Take That
 Medical Mysteries: NYC Emergency Room | 1-4 | 60 | 2.1 | 7.5 | 0 | 2 | Cooperative Game, Deduction, Scenario / Mission / Campaign Game, Solo / Solitaire Game
 Port Royal: Big Box | 1-5 | 50 | 1.8 | 7.5 | 0 | 3,4 | Contracts, Cooperative Game, Move Through Deck, Open Drafting, Push Your Luck, Set Collection, Solo / Solitaire Game
